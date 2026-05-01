@@ -1,4 +1,4 @@
-streamlit>=1.31.0
+streamlit>=1.57.0
 gitpython>=3.1.40
 sentence-transformers>=2.5.0
 faiss-cpu>=1.7.4
