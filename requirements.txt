@@ -1,5 +1,5 @@
 streamlit>=1.31.0
-gitpython>=3.1.40
+gitpython>=3.1.49
 sentence-transformers>=2.5.0
 faiss-cpu>=1.7.4
 langchain>=0.2.0
